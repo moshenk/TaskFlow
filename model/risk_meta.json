@@ -1,0 +1,65 @@
+{
+  "version": "taskflow-risk-lgbm-1.1.0",
+  "trained_at": "2026-12-22T08:37:22",
+  "feature_count": 19,
+  "threshold": 0.53,
+  "tuned": true,
+  "params": {
+    "n_estimators": 300,
+    "learning_rate": 0.04,
+    "num_leaves": 45,
+    "max_depth": 5,
+    "min_child_samples": 25,
+    "subsample": 0.81,
+    "colsample_bytree": 0.75,
+    "reg_lambda": 0.494
+  },
+  "holdout": {
+    "roc_auc": 0.8745,
+    "pr_auc": 0.804,
+    "f1": 0.7047,
+    "precision": 0.6816,
+    "recall": 0.7293,
+    "brier": 0.1405,
+    "threshold": 0.53,
+    "confusion_matrix": {
+      "tn": 3454,
+      "fp": 647,
+      "fn": 514,
+      "tp": 1385
+    }
+  },
+  "cv": {
+    "cv_mean": {
+      "roc_auc": 0.8759,
+      "pr_auc": 0.8054,
+      "f1": 0.7045,
+      "precision": 0.6903,
+      "recall": 0.7236,
+      "brier": 0.1387
+    },
+    "cv_std": {
+      "roc_auc": 0.005,
+      "pr_auc": 0.0071,
+      "f1": 0.0069,
+      "precision": 0.0403,
+      "recall": 0.037,
+      "brier": 0.0026
+    },
+    "oof_metrics": {
+      "roc_auc": 0.8758,
+      "pr_auc": 0.8052,
+      "f1": 0.7023,
+      "precision": 0.6823,
+      "recall": 0.7236,
+      "brier": 0.1387,
+      "threshold": 0.53,
+      "confusion_matrix": {
+        "tn": 13843,
+        "fp": 2560,
+        "fn": 2100,
+        "tp": 5497
+      }
+    }
+  }
+}

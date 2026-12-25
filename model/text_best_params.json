@@ -1,0 +1,5 @@
+{
+  "C": 0.1,
+  "cv_micro_f1": 0.8914,
+  "source": "scripts/tune_text.py"
+}

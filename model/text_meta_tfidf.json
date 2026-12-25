@@ -1,0 +1,74 @@
+{
+  "version": "taskflow-tags-tfidf-1.1.0",
+  "trained_at": "2026-12-22T08:37:50",
+  "kind": "logistic_regression",
+  "lr_c": 0.1,
+  "tuned": true,
+  "labels": [
+    "前端",
+    "后端",
+    "测试",
+    "文档",
+    "设计",
+    "运维",
+    "数据",
+    "算法"
+  ],
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "feature_dim": 7833,
+  "metrics": {
+    "model": "logistic_regression",
+    "micro_f1": 0.8873,
+    "macro_f1": 0.8872,
+    "subset_accuracy": 0.764,
+    "hamming_loss": 0.0418,
+    "per_label_f1": {
+      "前端": 0.8756,
+      "后端": 0.8875,
+      "测试": 0.8914,
+      "文档": 0.8992,
+      "设计": 0.8816,
+      "运维": 0.8905,
+      "数据": 0.8804,
+      "算法": 0.8917
+    }
+  },
+  "candidates": {
+    "linear_svc": {
+      "model": "linear_svc",
+      "micro_f1": 0.8194,
+      "macro_f1": 0.8194,
+      "subset_accuracy": 0.72,
+      "hamming_loss": 0.0761,
+      "per_label_f1": {
+        "前端": 0.8036,
+        "后端": 0.8384,
+        "测试": 0.8262,
+        "文档": 0.8112,
+        "设计": 0.826,
+        "运维": 0.8172,
+        "数据": 0.8121,
+        "算法": 0.8207
+      }
+    },
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "micro_f1": 0.8873,
+      "macro_f1": 0.8872,
+      "subset_accuracy": 0.764,
+      "hamming_loss": 0.0418,
+      "per_label_f1": {
+        "前端": 0.8756,
+        "后端": 0.8875,
+        "测试": 0.8914,
+        "文档": 0.8992,
+        "设计": 0.8816,
+        "运维": 0.8905,
+        "数据": 0.8804,
+        "算法": 0.8917
+      }
+    }
+  },
+  "elapsed_seconds": 18.0
+}

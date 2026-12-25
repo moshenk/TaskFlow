@@ -1,0 +1,108 @@
+{
+  "version": "taskflow-tags-bert-2.0.0",
+  "trained_at": "2026-12-22T08:53:05",
+  "kind": "bert",
+  "base_model": "bert-base-chinese",
+  "labels": [
+    "前端",
+    "后端",
+    "测试",
+    "文档",
+    "设计",
+    "运维",
+    "数据",
+    "算法"
+  ],
+  "train_rows": 21600,
+  "val_rows": 2400,
+  "test_rows": 6000,
+  "max_length": 96,
+  "batch_size": 32,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "epochs": 4,
+  "best_epoch": 1,
+  "best_val_micro_f1": 0.8857,
+  "validation": {
+    "threshold": 0.5,
+    "micro_f1": 0.8857,
+    "macro_f1": 0.8858,
+    "micro_precision": 1.0,
+    "micro_recall": 0.7949,
+    "subset_accuracy": 0.7596,
+    "hamming_loss": 0.0423,
+    "per_label_f1": {
+      "前端": 0.8826,
+      "后端": 0.8992,
+      "测试": 0.8667,
+      "文档": 0.8915,
+      "设计": 0.8772,
+      "运维": 0.9012,
+      "数据": 0.8744,
+      "算法": 0.8935
+    }
+  },
+  "threshold": 0.38000000000000017,
+  "metrics": {
+    "threshold": 0.5,
+    "micro_f1": 0.8882,
+    "macro_f1": 0.8881,
+    "micro_precision": 1.0,
+    "micro_recall": 0.7989,
+    "subset_accuracy": 0.7638,
+    "hamming_loss": 0.0414,
+    "per_label_f1": {
+      "前端": 0.8778,
+      "后端": 0.8898,
+      "测试": 0.8911,
+      "文档": 0.8992,
+      "设计": 0.8845,
+      "运维": 0.8906,
+      "数据": 0.8804,
+      "算法": 0.8917
+    }
+  },
+  "metrics_tuned_threshold": {
+    "threshold": 0.38,
+    "micro_f1": 0.8881,
+    "macro_f1": 0.888,
+    "micro_precision": 0.9997,
+    "micro_recall": 0.7989,
+    "subset_accuracy": 0.7637,
+    "hamming_loss": 0.0414,
+    "per_label_f1": {
+      "前端": 0.8778,
+      "后端": 0.8898,
+      "测试": 0.8911,
+      "文档": 0.8992,
+      "设计": 0.8836,
+      "运维": 0.8906,
+      "数据": 0.8804,
+      "算法": 0.8917
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2639,
+      "val_micro_f1": 0.8857,
+      "val_macro_f1": 0.8858,
+      "lr": 1.667e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1412,
+      "val_micro_f1": 0.8857,
+      "val_macro_f1": 0.8858,
+      "lr": 1.111e-05
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1338,
+      "val_micro_f1": 0.8857,
+      "val_macro_f1": 0.8858,
+      "lr": 5.56e-06
+    }
+  ],
+  "elapsed_seconds": 519.7
+}
